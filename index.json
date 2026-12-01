@@ -1,0 +1,357 @@
+{
+ "repo": "gb-roms-cn-01",
+ "count": 35,
+ "totalBytes": 26227345,
+ "games": [
+  {
+   "id": "gbc-azure-dreams",
+   "title": "青之梦境",
+   "file": "gbc-azure-dreams.zip",
+   "sortOrder": 1055,
+   "sha256": "a0316407ec3caab7bdf7c2d3d44c9a788051f49a4e0d17dc225cf6166357b6ad",
+   "size": 1048576,
+   "zipSize": 587372,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/azure-dreams.jpg"
+  },
+  {
+   "id": "gbc-buffy-the-vampire-slayer",
+   "title": "吸血鬼猎人巴菲",
+   "file": "gbc-buffy-the-vampire-slayer.zip",
+   "sortOrder": 1056,
+   "sha256": "2fce57192be43a58a139ea37ed6a240de4d72b2caaac56bd64e3c24852035a02",
+   "size": 1048576,
+   "zipSize": 461444,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/buffy-the-vampire-slayer-3861.jpg"
+  },
+  {
+   "id": "gbc-donkey-kong-country",
+   "title": "大金刚国度",
+   "file": "gbc-donkey-kong-country.zip",
+   "sortOrder": 1057,
+   "sha256": "cf6ea52e62929abd427709914b860909fa6f7219fe319e1f3e02d8afc3aed7d4",
+   "size": 4194304,
+   "zipSize": 1230958,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/donkey-kong-country.webp"
+  },
+  {
+   "id": "gbc-dragon-ball-z-legendary-super-warriors",
+   "title": "龙珠Z：传奇超级战士",
+   "file": "gbc-dragon-ball-z-legendary-super-warriors.zip",
+   "sortOrder": 1058,
+   "sha256": "8dab48cc81d14bcee7c73274df09cf5c4dd44c3b93d10a5a3175e04fead25dee",
+   "size": 2097152,
+   "zipSize": 678161,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/dragon-ball-z-legendary-super-warriors.jpg"
+  },
+  {
+   "id": "gbc-dragon-quest-monsters",
+   "title": "勇者斗恶龙怪兽系列",
+   "file": "gbc-dragon-quest-monsters.zip",
+   "sortOrder": 1059,
+   "sha256": "87b1b69981b27297e2d7cb0fcc2f3a0d7b6d7f1010c9ba16a03351b2ecb65ac1",
+   "size": 2097152,
+   "zipSize": 690275,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/dragon-quest-monsters.jpg"
+  },
+  {
+   "id": "gbc-dragon-warrior-monsters-2-cobis-journey",
+   "title": "勇者斗恶龙怪兽篇2",
+   "file": "gbc-dragon-warrior-monsters-2-cobis-journey.zip",
+   "sortOrder": 1060,
+   "sha256": "8e38a7420ef5239c7196aa4fd4b1499e65db2823e875bbf8241bb2199e766d4e",
+   "size": 4194304,
+   "zipSize": 1261578,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/dragon-warrior-monsters-2-cobi-s-journey.jpg"
+  },
+  {
+   "id": "gbc-dragon-warrior-monsters-terrys-wonderland",
+   "title": "勇者斗恶龙怪兽篇：特瑞迷宫",
+   "file": "gbc-dragon-warrior-monsters-terrys-wonderland.zip",
+   "sortOrder": 1061,
+   "sha256": "137a9bd2b0ab83f0547f12560b1bc5392e5412514645d18ac7d79c607902cc01",
+   "size": 2097152,
+   "zipSize": 790373,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/dragon-quest-monsters-terry.webp"
+  },
+  {
+   "id": "gbc-hype-the-time-quest",
+   "title": "时空冒险：海普的任务",
+   "file": "gbc-hype-the-time-quest.zip",
+   "sortOrder": 1062,
+   "sha256": "d1a1777f915392fc2c4c55a9d5f2571707e56842aced754d2aab698a25fce0b8",
+   "size": 1048576,
+   "zipSize": 435598,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/hype-the-time-quest.jpg"
+  },
+  {
+   "id": "gbc-joels-bizarre-pokeventure",
+   "title": "乔尔的奇异宝可梦冒险",
+   "file": "gbc-joels-bizarre-pokeventure.zip",
+   "sortOrder": 1063,
+   "sha256": "244057bf01abcf12162c0213b01dd4f150c5d7e0e198ec6f584343e470b4f454",
+   "size": 2097152,
+   "zipSize": 1039148,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/joel-s-bizarre-pokeventure.jpg"
+  },
+  {
+   "id": "gbc-kirby-tilt-n-tumble",
+   "title": "滚滚卡比",
+   "file": "gbc-kirby-tilt-n-tumble.zip",
+   "sortOrder": 1064,
+   "sha256": "6cf412aeb1ec60da1a401019d95dee1e76f0297154a7f06b55fb1657a71ed44f",
+   "size": 1048576,
+   "zipSize": 396335,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/kirby-tilt-n-tumble.webp"
+  },
+  {
+   "id": "gbc-mega-man-xtreme",
+   "title": "洛克人X：极限",
+   "file": "gbc-mega-man-xtreme.zip",
+   "sortOrder": 1065,
+   "sha256": "638225d961484c8749ff8ceba1c865d267a5401b0d37a3a84cac7a6fb6bd8b9a",
+   "size": 1048576,
+   "zipSize": 506397,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/mega-man-xtreme.webp"
+  },
+  {
+   "id": "gbc-mega-man-xtreme-2",
+   "title": "洛克人X 极限2",
+   "file": "gbc-mega-man-xtreme-2.zip",
+   "sortOrder": 1066,
+   "sha256": "e37a14a8e61bd64f2226dacc26a7ee75dd90abfcf88c5016eb97b76ecda0ddca",
+   "size": 1048576,
+   "zipSize": 542114,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/mega-man-xtreme-2.webp"
+  },
+  {
+   "id": "gbc-metal-gear-solid",
+   "title": "合金装备",
+   "file": "gbc-metal-gear-solid.zip",
+   "sortOrder": 1067,
+   "sha256": "56a69d19ba26941a25adad8bdf17c7baba12245097e901999f4c897eec877ddb",
+   "size": 2097152,
+   "zipSize": 870707,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/metal-gear-solid.webp"
+  },
+  {
+   "id": "gbc-metal-walker",
+   "title": "金属战士",
+   "file": "gbc-metal-walker.zip",
+   "sortOrder": 1068,
+   "sha256": "58130b462d7760624fa150938f5e3958f9185ef827644855acdef38ff6d55749",
+   "size": 1048576,
+   "zipSize": 406783,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/metal-walker.jpg"
+  },
+  {
+   "id": "gbc-pokemon-christmas",
+   "title": "宝可梦：圣诞",
+   "file": "gbc-pokemon-christmas.zip",
+   "sortOrder": 1069,
+   "sha256": "052df69787837e53b76f56cebcb5fbc3e5d6a6736d0fa8a5790992400839c145",
+   "size": 2097152,
+   "zipSize": 771748,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/pokemon-christmas.jpg"
+  },
+  {
+   "id": "gbc-pokemon-crystal-clear",
+   "title": "宝可梦：水晶透明版",
+   "file": "gbc-pokemon-crystal-clear.zip",
+   "sortOrder": 1070,
+   "sha256": "a9685b36314d095495f634f918ae36dcecc9bc4ab47fbaf2eda8d029f6bf7521",
+   "size": 2097152,
+   "zipSize": 1209329,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/pokemon-crystal-clear.jpg"
+  },
+  {
+   "id": "gbc-pokemon-diamond-v2",
+   "title": "宝可梦 钻石 V2",
+   "file": "gbc-pokemon-diamond-v2.zip",
+   "sortOrder": 1071,
+   "sha256": "36d434a24d3eb39b75e00c95bd9de9802226a22024a98acc17260924d32bd0b1",
+   "size": 2097152,
+   "zipSize": 624282,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/pokemon-diamond-v2.jpg"
+  },
+  {
+   "id": "gbc-pokemon-prism",
+   "title": "口袋妖怪：棱镜",
+   "file": "gbc-pokemon-prism.zip",
+   "sortOrder": 1072,
+   "sha256": "68e8660d6e822d24076f9464f28a18c469fa32b0279039925d0c9c1fdb4b419e",
+   "size": 4194304,
+   "zipSize": 921646,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/pokemon-prism.jpg"
+  },
+  {
+   "id": "gbc-pokemon-prism-2012",
+   "title": "口袋妖怪：棱镜版",
+   "file": "gbc-pokemon-prism-2012.zip",
+   "sortOrder": 1073,
+   "sha256": "86a69faccaac3229f5d1520da9ec685d6da76308f055be0feed088a57c366105",
+   "size": 4194304,
+   "zipSize": 1005586,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/pokemon-prism-2012.jpg"
+  },
+  {
+   "id": "gbc-pokemon-pyrite",
+   "title": "宝可梦·黄铁矿",
+   "file": "gbc-pokemon-pyrite.zip",
+   "sortOrder": 1074,
+   "sha256": "abf14149308b04d5482c5d4c60eae8d8b6e08e143c35627ca35aea2a57cdc588",
+   "size": 2097152,
+   "zipSize": 1086692,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/pokemon-pyrite.jpg"
+  },
+  {
+   "id": "gbc-pokemon-xy-naturia",
+   "title": "宝可梦：XY 自然版",
+   "file": "gbc-pokemon-xy-naturia.zip",
+   "sortOrder": 1075,
+   "sha256": "f5cf696dd41f104c83e1a9a9c845954fdb13749a8e86d60924b5aeeb200401e6",
+   "size": 2097152,
+   "zipSize": 941107,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/pokemon-xy-naturia.jpg"
+  },
+  {
+   "id": "gbc-pokemon-dark-energy",
+   "title": "宝可梦：黑暗能量",
+   "file": "gbc-pokemon-dark-energy.zip",
+   "sortOrder": 1076,
+   "sha256": "96e2be1f2bec99c3b79594134192057c817ed22c5466013d89790e35e0ac117b",
+   "size": 2097152,
+   "zipSize": 813179,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/pokemon-dark-energy.jpg"
+  },
+  {
+   "id": "gbc-pokemon-polished-crystal",
+   "title": "宝可梦：晶亮版本",
+   "file": "gbc-pokemon-polished-crystal.zip",
+   "sortOrder": 1077,
+   "sha256": "fdc389af351910f6277c7d6d4b6231a41029870d93e513013eb2f106136ca4c9",
+   "size": 2097152,
+   "zipSize": 1061439,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/pokemon-polished-crystal.jpg"
+  },
+  {
+   "id": "gbc-power-quest",
+   "title": "力量任务",
+   "file": "gbc-power-quest.zip",
+   "sortOrder": 1078,
+   "sha256": "8fe813c33c533bbee15419090eac90205f7a04ba1aa9ab6943ad7a27c31378e6",
+   "size": 1048576,
+   "zipSize": 263370,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/power-quest.jpg"
+  },
+  {
+   "id": "gbc-quest-rpg-brians-journey",
+   "title": "勇者斗恶龙外传：布莱恩的冒险",
+   "file": "gbc-quest-rpg-brians-journey.zip",
+   "sortOrder": 1079,
+   "sha256": "6242b49e85e9652c278ceae22fd5c888495222b4ba78c0a82bb925f2acf66ac1",
+   "size": 2097152,
+   "zipSize": 361227,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/quest-rpg-brian-s-journey.jpg"
+  },
+  {
+   "id": "gbc-resident-evil-gaiden",
+   "title": "生化危机：外传",
+   "file": "gbc-resident-evil-gaiden.zip",
+   "sortOrder": 1080,
+   "sha256": "9a97678cbd8da02c8763e977674e17f460c06ea8b73bad35c52fe6817f506d44",
+   "size": 2097152,
+   "zipSize": 711816,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/resident-evil-gaiden.jpg"
+  },
+  {
+   "id": "gbc-shantae",
+   "title": "桑塔",
+   "file": "gbc-shantae.zip",
+   "sortOrder": 1081,
+   "sha256": "1b92e22d5510c51bab97d23074e4aad7464d93eb15f7596ef7da0a5efa27a19d",
+   "size": 4194304,
+   "zipSize": 1298624,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/shantae.webp"
+  },
+  {
+   "id": "gbc-super-mario-bros-deluxe",
+   "title": "超级马里奥兄弟 豪华版",
+   "file": "gbc-super-mario-bros-deluxe.zip",
+   "sortOrder": 1082,
+   "sha256": "c06af1a1c2a804e4169fd9bfd6eee7073545d88c97febc96c345dd10efd77547",
+   "size": 1048576,
+   "zipSize": 350836,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/super-mario-bros-deluxe.webp"
+  },
+  {
+   "id": "gbc-the-legend-of-zelda-links-awakening-dx",
+   "title": "塞尔达传说：织梦岛 DX",
+   "file": "gbc-the-legend-of-zelda-links-awakening-dx.zip",
+   "sortOrder": 1083,
+   "sha256": "c95dd3d9cb798e86c28e3269554e458d434bf3277b96cadf5bc81cfacfb5ee60",
+   "size": 1048576,
+   "zipSize": 497441,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/the-legend-of-zelda-link-s-awakening-dx.jpg"
+  },
+  {
+   "id": "gbc-the-legend-of-zelda-oracle-of-ages",
+   "title": "塞尔达传说：时空之章",
+   "file": "gbc-the-legend-of-zelda-oracle-of-ages.zip",
+   "sortOrder": 1084,
+   "sha256": "0b56b78a9e45452e98c33edd111234931f1e034dc097f6f23082eb8db6055474",
+   "size": 1048576,
+   "zipSize": 698612,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/the-legend-of-zelda-oracle-of-ages.jpg"
+  },
+  {
+   "id": "gbc-the-legend-of-zelda-oracle-of-seasons",
+   "title": "塞尔达传说：大地之章",
+   "file": "gbc-the-legend-of-zelda-oracle-of-seasons.zip",
+   "sortOrder": 1085,
+   "sha256": "862a51368fb30539279d336b3fe193b43876d2cb15c87a36f5da517804ab3971",
+   "size": 1048576,
+   "zipSize": 677526,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/the-legend-of-zelda-oracle-of-seasons.jpg"
+  },
+  {
+   "id": "gbc-wario-land-3",
+   "title": "瓦里奥大陆3",
+   "file": "gbc-wario-land-3.zip",
+   "sortOrder": 1086,
+   "sha256": "b625ed03e7553cc29ebc4203d919838312fc9f9f85915f5d2eddfe14aec77406",
+   "size": 2097152,
+   "zipSize": 639657,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/wario-land-3.webp"
+  },
+  {
+   "id": "gbc-wario-land-super-mario-land3",
+   "title": "瓦力欧大陆：超级马力欧大陆3",
+   "file": "gbc-wario-land-super-mario-land3.zip",
+   "sortOrder": 1087,
+   "sha256": "3d3efaa59c8022e7ae575058a6d692f711d067072be03729adc7bcbfefb76791",
+   "size": 1048576,
+   "zipSize": 293748,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/wario-land-super-mario-land-3.webp"
+  },
+  {
+   "id": "gbc-warlocked",
+   "title": "魔法锁定",
+   "file": "gbc-warlocked.zip",
+   "sortOrder": 1088,
+   "sha256": "d0456720a477d8fa52a221f8853475bdf200430820dc4bf84d47da96deab9510",
+   "size": 2097152,
+   "zipSize": 432412,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/warlocked-3839.jpg"
+  },
+  {
+   "id": "gbc-yu-gi-oh-dark-duel-stories",
+   "title": "游戏王：暗之对决传说",
+   "file": "gbc-yu-gi-oh-dark-duel-stories.zip",
+   "sortOrder": 1089,
+   "sha256": "4336ce47861a57c2127aebb3d81cf02e4eb418bf01f3a342afca9f8dd3a1c618",
+   "size": 4194304,
+   "zipSize": 1669825,
+   "coverUrl": "https://g.onlineclassicgame.com/games/logo/yu-gi-oh-dark-duel-stories.jpg"
+  }
+ ]
+}
